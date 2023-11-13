@@ -1,7 +1,7 @@
 TaskManager includes serveral integrations - if needed plugin is loaded on the server, TaskManager will automatically execute an action to it.
 
 ### DecentHolograms
-DecentHolograms is plugin which can create holograms in world. In TaskManager it's used to render task lists of players at place which they select with `/establish` command. This command is used for creating holograms on actual position of player during time of execution. There's always up to one hologram per player, so repetitive invokation causes teleporting of hologram to new position in the world.
+[DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-1-papi-support-no-dependencies.96927/) is plugin which can create holograms in world. In TaskManager it's used to render task lists of players at place which they select with `/establish` command. This command is used for creating holograms on actual position of player during time of execution. There's always up to one hologram per player, so repetitive invokation causes teleporting of hologram to new position in the world.
 
 ### Discord
 
