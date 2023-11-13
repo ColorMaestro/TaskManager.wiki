@@ -16,4 +16,4 @@ Notification is sent in these situations:
 - Transferring task
 
 ### Dynmap
-Plugin [Dynmap](https://www.spigotmc.org/resources/dynmap%C2%AE.274/) provides real time web-based map system, where you can see world from different perspectives. Dynmap gives possibility to add various markers on the map. Taskmanager uses this opportunity to add markers which show locations where are tasks in progress (orange flag) or finished (green flag).
+Plugin [Dynmap](https://www.spigotmc.org/resources/dynmap%C2%AE.274/) provides real time web-based map system, where you can see world from different perspectives. Dynmap gives possibility to add various markers on the map. TaskManager uses this opportunity to add markers which show locations where are tasks in progress (orange flag) or finished (green flag). Markers are hidden by default so everytime you access the map in browser you need to turn them on in the menu in upper left corner.
