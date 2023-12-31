@@ -15,6 +15,7 @@ taskmanager.establish
 **Administration** - permissions intended for players who manage tasks.
 ```
 taskmanager.addmember
+taskmanager.removemember
 taskmanager.addtask
 taskmanager.preparetask
 taskmanager.assigntask
